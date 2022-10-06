@@ -1,0 +1,103 @@
+{
+  "main": {
+    "id": "b98d1c4f61138502",
+    "type": "split",
+    "children": [
+      {
+        "id": "8a074da000428eee",
+        "type": "leaf",
+        "state": {
+          "type": "markdown",
+          "state": {
+            "file": "Notes/Notes 18 - 24.07.2022.md",
+            "mode": "source",
+            "source": false
+          }
+        }
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "190b66e199d83ade",
+    "type": "split",
+    "children": [
+      {
+        "id": "e1d7f69b102830b2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4edd77fe9e40ba51",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {}
+            }
+          },
+          {
+            "id": "04dd809215e84626",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "83b7000956708d4b",
+    "type": "split",
+    "children": [
+      {
+        "id": "91ca4029ea52a090",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "064324facdd73d8d",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Notes/Notes 18 - 24.07.2022.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "active": "8a074da000428eee",
+  "lastOpenFiles": [
+    "Notes/Notes 18 - 24.07.2022.md",
+    "Notes/Notes 17 - 17.07.2022.md",
+    "Uthrend.md",
+    "Notes/Notes 15 - 22.05.2022.md",
+    "Notes/Notes 2 - 12.01.2022.md",
+    "Notes/Notes 1 - 30.12.2021.md",
+    "Charaktere/Arcy.md",
+    "Sturmklaue.md",
+    "Notes/Notes 0 - 22.12.2021.md",
+    "Notes/Notes 14 - 01.05.2022.md"
+  ]
+}
