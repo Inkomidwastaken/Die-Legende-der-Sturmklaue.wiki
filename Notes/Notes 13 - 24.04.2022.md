@@ -13,7 +13,7 @@ Wird benutzt um alles was aud metall ist zu verstärken und magische eigenschaft
 
 Emporio holt sich den Bag of holding von Pete
 
-Pete empfiehlt den Schwarzmarkt, vor allem aber das Fahtrende Folk um nach Spellbooks zu kaufen.
+Pete empfiehlt den Schwarzmarkt, vor allem aber das Fahrende Folk um nach Spellbooks zu kaufen.
 
 Satara ist eine Freundin von Tacles Frau und schülerin an der akademie Ostaermark
 
@@ -29,7 +29,7 @@ GBJs schiff hat ein Herz mit gesicht drinn als Gallionsfigur. Das Schiff heis Th
 
 Gemini Behandelt Verletzte Kinder (unter dem namen dr wellengand)
 
-Emporio geht zu Bücherhändler beim reisenden Folk
+Emporio geht zu Bücherhändler (Loxodon) beim Fahrendem Folk
 - intellect fortress für 150gp
 - legend lore für 5500gp
 - Buch "Fortgeschritene demonologie"
@@ -48,5 +48,5 @@ Ajay als 1. Mate
 
 
 Silvers heit sein Arm und bein beim Experiment mit Energiekernen verloren
-Silvers wurde nicht in Pentagrad geboren
+Silvers wurde nicht in Pentagard geboren
 

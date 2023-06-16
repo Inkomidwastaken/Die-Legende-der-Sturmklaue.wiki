@@ -45,7 +45,7 @@ emporio untesuch cedis Tagebuch:
 - verucht portale zu öffnen, fast immer gescheitert oder problematisch
 - 1 woche pause
 - Durchbruch. Portal erschaffen. hat dort "Subjekt" Gemini gefunden
-- schreibt darüber dass Gemini anders ist al ormale Farys
+- schreibt darüber dass Gemini anders ist al normale Farys
 - Schreibt darüber dass emporo Gemini geklaut hat.
 - letzter eintrag: alles in destend verkauft und mit geld eine der besten söldnergrppen angeheuert und jagd gemacht
 - Zusammengefalteter brief im Tagebuch:
@@ -85,7 +85,7 @@ MMN: "wo befindet sich umberlee"
 Antwort: "Die Seehexe ist zuhause und doch fern."
 
 Hüter Des Walles ist ein Orden der an den 3 Türmen den Wall aufrecht erhällt und überwacht.
-80% Fellonhall 20% Pentagrad
+80% Fellonhall 20% Pentagard
 In Fellonhall sehr angesehene Magier oder Krieger.
 
 Luthosa sieht fahrende insel in dder nacht

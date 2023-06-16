@@ -1,5 +1,5 @@
 ---
-aliases: little breeze
+aliases: little breeze, Ajay, Josua Osthalz
 tags: PC
 ---
 
